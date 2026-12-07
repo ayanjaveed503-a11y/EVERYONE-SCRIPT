@@ -649,7 +649,7 @@ end
 -- Startup Chat Message
 task.spawn(function()
 	task.wait(1)
-	sendChat("[🔥SHIV SPAMMER LOAD..🔥]")
+	sendChat("@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@💢 shiv spammer lorded 💢")
 end)
 
 local function collectTargets()
