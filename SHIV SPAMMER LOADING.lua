@@ -14,7 +14,7 @@ local player = Players.LocalPlayer
 local playerGui = player:FindFirstChild("PlayerGui") or player:WaitForChild("PlayerGui")
 
 -- Target hub loadstring URL (replace with your raw URL if needed)
-local MAIN_LOADSTRING_URL = "https://raw.githubusercontent.com/ayanjaveed503-a11y/AYAN-HUB2/refs/heads/main/AYANUU%20HUB%20FINAL3.lua"
+local MAIN_LOADSTRING_URL = "https://raw.githubusercontent.com/ayanjaveed503-a11y/EVERYONE-SCRIPT/refs/heads/main/SHIV%20SPAMMER.lua"
 
 local THEME = {
     BgObsidian = Color3.fromRGB(9, 3, 5),
